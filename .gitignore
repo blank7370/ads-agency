@@ -1,2 +1,8 @@
 .DS_Store
 .env*.local
+
+# Private business documents, never publish
+/PROJECT.md
+/PPC Executive interview kit.md
+# Holds interview questions and scoring guide
+/one-way-interview/

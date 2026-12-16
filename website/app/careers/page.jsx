@@ -77,7 +77,7 @@ export default function Page() {
           <li>4. A 45-minute video call about your task and a live problem</li>
           <li>5. References, right-to-work check and a written offer</li>
         </ul>
-        <p>AI helps us review the recorded interview. A person reviews every candidate and makes every decision. You can ask for a written or phone alternative, or other reasonable adjustments. See our <a className="m-link" href="/privacy/">privacy policy</a>.</p>
+        <p>A person reviews every recorded interview and makes every decision. You can ask for a written or phone alternative, or other reasonable adjustments. See our <a className="m-link" href="/privacy/">privacy policy</a>.</p>
       </section>
     </>
   );
